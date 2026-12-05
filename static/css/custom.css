@@ -176,6 +176,7 @@ footer p:not(:last-child) {
   margin-top: 2rem;
 }
 
+strong,
 .text-bold {
   font-weight: 700;
 }
